@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Deluxe - елітна техніка</title>
     <style>
+        /* Загальні стилі — коричнево-пастельна гама */
         * {
             margin: 0;
             padding: 0;
@@ -13,7 +14,7 @@
 
         body {
             font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background-color: #f9f2eb; /* дуже світлий пастельний беж */
+            background-color: #f9f2eb;
             color: #4a3428;
             padding: 30px 20px 50px;
             display: flex;
@@ -30,6 +31,7 @@
             border: 1px solid #e5d5c8;
         }
 
+        /* === ШАПКА === */
         .header {
             text-align: center;
             border-bottom: 2px solid #dcc9b8;
@@ -71,6 +73,7 @@
             background: #e8d3c4;
         }
 
+        /* === СІТКА ТОВАРІВ === */
         .products {
             display: flex;
             flex-wrap: wrap;
@@ -136,6 +139,7 @@
             padding: 0 4px;
         }
 
+        /* === КОНТАКТИ === */
         .contacts {
             background: #f2e7de;
             border-radius: 32px;
@@ -209,7 +213,6 @@
             letter-spacing: 1px;
         }
 
-        /* адаптив */
         @media (max-width: 600px) {
             .container {
                 padding: 20px 16px;
@@ -233,19 +236,19 @@
 <body>
     <div class="container">
 
+        <!-- ШАПКА -->
         <div class="header">
             <div class="shop-name">«Deluxe»</div>
             <div class="shop-sub">Ваш німецький вибір</div>
-            <div class="new-badge"> Нові позиції в продажі!</div>
+            <div class="new-badge">✨ Нові позиції в продажі!</div>
         </div>
 
-        <!-- ТОВАРИ (3 картки) -->
+        <!-- ТОВАРИ -->
         <div class="products">
             <!-- 1. Електрична пилка -->
             <div class="product-card">
-                <div class="product-img" id="img1">
-                    <!-- СЮДИ ВСТАВ СВОЮ КАРТИНКУ (див. інструкцію нижче) -->
-                    <img src="img/pilka.jpg" alt="Електрична пилка" />
+                <div class="product-img">
+                    <img src="pilka.jpg" alt="Електрична пилка" />
                 </div>
                 <h3>Електрична пилка</h3>
                 <p>Функціональність та безпека, оберіть свій комфорт</p>
@@ -253,8 +256,8 @@
 
             <!-- 2. Шуруповерт -->
             <div class="product-card">
-                <div class="product-img" id="img2">
-                    <img src="img/shurupovert.jpg" alt="Шуруповерт" />
+                <div class="product-img">
+                    <img src="shurupovert.jpg" alt="Шуруповерт" />
                 </div>
                 <h3>Шуруповерт</h3>
                 <p>Ударний, безщітковий з двома акумуляторами</p>
@@ -262,17 +265,17 @@
 
             <!-- 3. Дрель -->
             <div class="product-card">
-                <div class="product-img" id="img3">
-                    <img src="img/drel.jpg" alt="Дрель" />
+                <div class="product-img">
+                    <img src="drel.jpg" alt="Дрель" />
                 </div>
                 <h3>Дрель</h3>
                 <p>Легкий, але найпотужніший в своєму роді</p>
             </div>
         </div>
 
-        <!-- КОНТАКТНА ІНФОРМАЦІЯ -->
+        <!-- КОНТАКТИ -->
         <div class="contacts">
-            <h2>Контактна інформація</h2>
+            <h2>📬 Контактна інформація</h2>
             <p><span style="font-weight:300;"></span> +38 063 676 7452 — Гузій Поліна</p>
             <p>
                 <span style="font-weight:300;"></span>
